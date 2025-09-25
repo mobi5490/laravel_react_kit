@@ -1,3 +1,7 @@
+
+@import 'tailwind.css';
+@import 'fontawesome-7-0-1/css/all.min.css';
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
